@@ -21,7 +21,7 @@
         `*DATE:* ${date}\n` +
         `*TIME:* ${time}`;
 
-        const whatsappURL = `https://wa.me\{shopNumber}?text=${encodeURIComponent(message)}`;
+        const whatsappURL = `https://wa.me/${shopNumber}?text=${encodeURIComponent(message)}`;
         window.open(whatsappURL, "_blank");
 
       });

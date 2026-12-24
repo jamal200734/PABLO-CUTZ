@@ -10,7 +10,7 @@
         const date = document.getElementById("date").value;
         const time = document.getElementById("time").value;
 
-        const shopNumber = "233240000000";
+        const shopNumber = "233535232629";
 
         const message =
         `Hello PABLO CUTZ , I would like to book an appointment:\n\n` +

@@ -11,7 +11,7 @@
         const time = document.getElementById("time").value;
 
         // Create a WhatsApp link with the booking details
-        const shopNumber = "233535232629";
+        const shopNumber = "233555492547"; //Pablo Cutz WhatsApp number
 
         const message =
         `Hello PABLO CUTZ , I would like to book an appointment:\n\n` +

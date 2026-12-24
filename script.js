@@ -10,6 +10,7 @@
         const date = document.getElementById("date").value;
         const time = document.getElementById("time").value;
 
+        // Create a WhatsApp link with the booking details
         const shopNumber = "233535232629";
 
         const message =
